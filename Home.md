@@ -7,5 +7,6 @@ Discover the satisfaction of preparing meals that not only nourish your body but
 
 ## Recipe List
 - [Broccoli Cheddar Soup](https://github.com/akschuler/Cooking/wiki/Broccoli-Cheddar-Soup)
+- [Creamy Basil Chicken Skillet](https://github.com/akschuler/Cooking/wiki/Creamy-Basil-Chicken-Skillet)
 - [Steak and Ale Soup](https://github.com/akschuler/Cooking/blob/main/SteakAleSoup.md)
 - [Shrimp Scampi](https://github.com/akschuler/Cooking/blob/main/ShrimpScampi.md)
