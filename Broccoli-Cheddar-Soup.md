@@ -6,6 +6,12 @@ Description
 
 ## Information
 
+| Prep | Cook | Total |
+| :---: | :---: | :---: |
+| 20 Min | 40 Min | 60 Min |
+
+> Total Servings: ~6
+
 ## Ingredients
 
 - [ ] 5 tbsp Butter
