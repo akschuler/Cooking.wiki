@@ -6,6 +6,6 @@ We understand that not everyone has formal culinary training, and that's perfect
 Discover the satisfaction of preparing meals that not only nourish your body but also bring joy to your table. With a focus on approachable recipes, clear guidance, and a sprinkle of inspiration, "Cooking Comfortably" is your passport to a world of flavors waiting to be explored. Let's dive into the heart of the kitchen together, where the warmth of homemade goodness and the joy of cooking await you!
 
 ## Recipe List
-
+- [Broccoli Cheddar Soup](https://github.com/akschuler/Cooking/wiki/Broccoli-Cheddar-Soup)
 - [Steak and Ale Soup](https://github.com/akschuler/Cooking/blob/main/SteakAleSoup.md)
 - [Shrimp Scampi](https://github.com/akschuler/Cooking/blob/main/ShrimpScampi.md)
