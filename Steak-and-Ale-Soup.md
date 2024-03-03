@@ -1,5 +1,7 @@
 # Steak and Ale Soup
 
+![SteakandAleSoup](https://github.com/akschuler/Cooking/assets/22461138/b0af6d76-c804-46c0-99de-a3bbdcc32c5b)
+
 Indulge your senses in the rich and comforting embrace of our Hearty Steak and Ale Soup—a soul-warming creation that marries succulent steak, earthy mushrooms, and the robust notes of ale. Crafted with care, this recipe transforms simple ingredients into a bowlful of savory goodness, perfect for cozy evenings or welcoming guests with a taste of homemade warmth.
 
 Begin your culinary journey by caramelizing mushrooms to golden perfection in a pot kissed with butter, creating a depth of flavor that sets the tone for the entire dish. Once the mushrooms are set aside, the spotlight turns to tender steak cubes, dusted with flour to create a golden crust that adds a delightful texture to each bite.
