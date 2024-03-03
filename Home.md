@@ -7,8 +7,5 @@ Discover the satisfaction of preparing meals that not only nourish your body but
 
 ## Recipe List
 
-### Beef
 - [Steak and Ale Soup](https://github.com/akschuler/Cooking/blob/main/SteakAleSoup.md)
-
-### Seafood
 - [Shrimp Scampi](https://github.com/akschuler/Cooking/blob/main/ShrimpScampi.md)
